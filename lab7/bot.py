@@ -11,8 +11,7 @@ bot = TeleBot(BOT_TOKEN)
 def send_welcome(message):
     bot.send_message(
         message.chat.id,
-        "Привіт! Я ехо-бот. Напиши мені будь-що, і я повторю це.",
-    )
+        "Привіт! Я ехо-бот. Напиши мені будь-що, і я повторю це.")
 
 
 @bot.message_handler(content_types=["text"])
